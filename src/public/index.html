@@ -44,22 +44,31 @@
 
   <!-- ===================== INGRESO ===================== -->
   <main id="vistaIngreso" class="ingreso oculto">
-    <div class="caja">
-      <span class="marca">Bot<b>Arca</b></span>
-      <p class="lema">Facturación electrónica de ARCA, desde la compu o el celular.</p>
+    <div class="caja ingreso-tarjeta">
+      <div class="ingreso-encabezado">
+        <div class="ingreso-logo-wrap">
+          <img src="img/logo-botarca.png" alt="Logo BotArca" class="ingreso-logo" width="76" height="76">
+        </div>
+        <span class="marca">Bot<b>Arca</b></span>
+        <p class="lema">Facturación electrónica inteligente y oficial conectada a ARCA.</p>
+        <div class="ingreso-insignias">
+          <span class="insignia-cert"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Certificados Digitales WSFEv1</span>
+          <span class="insignia-seguro"><svg class="ic" aria-hidden="true"><use href="#i-enchufe"/></svg> RG 5616 / RG 4892</span>
+        </div>
+      </div>
 
       <form id="formIngreso" novalidate>
         <h1 class="sr">Ingresar</h1>
         <div>
           <label for="ingUsuario">Usuario o email</label>
-          <input id="ingUsuario" autocomplete="username" required>
+          <input id="ingUsuario" autocomplete="username" placeholder="admin o tu@email.com" required>
         </div>
         <div>
           <label for="ingClave">Contraseña</label>
-          <input id="ingClave" type="password" autocomplete="current-password" required>
+          <input id="ingClave" type="password" autocomplete="current-password" placeholder="••••••••" required>
         </div>
         <div id="ingMensaje" class="aviso error oculto" role="alert"></div>
-        <button class="boton principal" type="submit">Ingresar</button>
+        <button class="boton principal ingreso-btn" type="submit">Ingresar al sistema</button>
         <div class="pie">
           <a href="#" data-vista-ingreso="olvido">Olvidé mi contraseña</a>
           <a href="#" data-vista-ingreso="registro">Crear usuario</a>

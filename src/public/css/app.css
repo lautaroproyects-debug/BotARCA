@@ -376,12 +376,54 @@ dialog .d-pie { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: 
 .toast.ok svg { color: #9ed9b0; }
 
 /* ---------- Ingreso ---------- */
-.ingreso { min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; }
-.ingreso .caja { width: 100%; max-width: 420px; }
-.ingreso .marca { font-size: 34px; display: block; margin-bottom: 6px; }
-.ingreso .lema { color: var(--tinta-3); margin-bottom: 28px; }
+.ingreso { min-height: 100dvh; display: grid; place-items: center; padding: 32px 16px; background: radial-gradient(circle at 50% 20%, #ffffff 0%, var(--papel) 80%); }
+.ingreso .caja { width: 100%; max-width: 440px; }
+.ingreso-tarjeta {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: 6px;
+  padding: 36px 32px;
+  box-shadow: 0 4px 20px -2px rgba(23, 24, 26, 0.05), 0 1px 3px rgba(23, 24, 26, 0.03);
+}
+.ingreso-encabezado { text-align: center; margin-bottom: 24px; }
+.ingreso-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 92px;
+  height: 92px;
+  background: var(--papel);
+  border: 1px solid var(--linea);
+  border-radius: 18px;
+  margin-bottom: 14px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+.ingreso-logo { width: 72px; height: 72px; object-fit: contain; }
+.ingreso .marca { font-size: 32px; display: block; margin-bottom: 4px; letter-spacing: -0.02em; }
+.ingreso .lema { color: var(--tinta-3); font-size: 14px; margin-bottom: 14px; line-height: 1.4; }
+.ingreso-insignias {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 4px;
+}
+.insignia-cert, .insignia-seguro {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 500 11px/1.2 var(--sans);
+  color: var(--tinta-2);
+  background: var(--hundido);
+  border: 1px solid var(--linea);
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+.insignia-cert svg.ic { width: 13px; height: 13px; color: var(--ok); }
+.insignia-seguro svg.ic { width: 13px; height: 13px; color: var(--naranja-texto); }
+.ingreso-btn { min-height: 48px; font-size: 16px; font-weight: 600; width: 100%; margin-top: 6px; }
 .ingreso form { display: grid; gap: 16px; }
-.ingreso .pie { margin-top: 20px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 14px; }
+.ingreso .pie { margin-top: 22px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; border-top: 1px solid var(--linea); padding-top: 16px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
